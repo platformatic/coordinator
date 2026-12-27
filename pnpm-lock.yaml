@@ -205,8 +205,8 @@ importers:
         specifier: ^8.11.10
         version: 8.23.1
       cleaner-spec-reporter:
-        specifier: ^1.0.3
-        version: 1.0.3
+        specifier: ^3.0.0
+        version: 3.0.3
       eslint:
         specifier: ^10.0.0
         version: 10.17.0
@@ -477,9 +477,9 @@ packages:
   cacheable@2.5.0:
     resolution: {integrity: sha512-60cyAOytib/OzBw1JNSoSV/boK1AtHryDIjvVBk7XbN4ugfkM3+Sry7fEjNgPMGgOjuaZPAp8ruZ0Cxafwyq9g==}
 
-  cleaner-spec-reporter@1.0.3:
-    resolution: {integrity: sha512-LgsmrqWRVLcfpyom+A50ukifqg0To+G3UJwKLg/C9r+flm+3MZQQe2MpX4T1fRhMV9VPe+8JuTkGU2gp375G2A==}
-    engines: {node: '>= 22.21.0'}
+  cleaner-spec-reporter@3.0.3:
+    resolution: {integrity: sha512-X8Pn0HbSSv5dLWtwekzm2oKYupy2kszLIUbOaQ69WNrhZuczGXDzYUX972kf8GTXUff8aiWG8+z/OeqTkAxh3w==}
+    engines: {node: '>= 24.0.0'}
 
   cluster-key-slot@1.1.2:
     resolution: {integrity: sha512-RMr0FhtfXemyinomL4hrWcYJxmX6deFdCxpJzhDttxgO1+bcCnkk+9drydLVDmAMG7NE6aN/fl4F7ucU/90gAA==}
@@ -1355,7 +1355,7 @@ snapshots:
       keyv: 5.6.0
       qified: 0.10.1
 
-  cleaner-spec-reporter@1.0.3: {}
+  cleaner-spec-reporter@3.0.3: {}
 
   cluster-key-slot@1.1.2: {}
 
